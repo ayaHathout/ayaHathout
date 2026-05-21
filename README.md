@@ -8,7 +8,7 @@ Building secure, scalable backend systems using Java and modern Spring technolog
 
 ---
 
-📄 **Resume** → [View PDF](https://drive.google.com/file/d/1MXIbiuR1O1SeQtBljn8fbvqI1qnHmxe9/view?usp=sharing) 
+📄 **Resume** → [View PDF](https://drive.google.com/file/d/135xUAeLaRNrGL1EybeozT54L_nrYNjLH/view?usp=sharing) 
 
 💼 **LinkedIn** → [Aya Hathout](https://www.linkedin.com/in/aya-hathout/) 
 

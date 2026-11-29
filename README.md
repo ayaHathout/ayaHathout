@@ -2,7 +2,7 @@
 
 # Aya Hathout
 
-**Java Backend Engineer | Spring Boot | Microservices | Fintech**
+**Java Backend Engineer | Spring Boot | Microservices**
 
 </div>
 

@@ -8,14 +8,14 @@
 
 ---
 
-Java Backend Engineer building backend services for digital payment systems. I focus on designing secure, reliable APIs and distributed systems with Java and the Spring ecosystem.
+Java Backend Engineer building scalable backend services for enterprise platforms. I focus on designing secure, reliable APIs and distributed systems with Java and the Spring ecosystem.
 
 ### 👩‍💻 About Me
 
-- Backend experience in fintech and enterprise e-payment platforms
-- Focused on Spring Boot, Microservices, and system reliability
-- Currently deepening: System Design, CI/CD, Kubernetes, AWS, and AI integration with Spring AI
-- ICPC competitive programmer with 1,300+ solved problems
+- **Experience:** building and maintaining backend microservices for large-scale enterprise platforms, with RESTful APIs, role-based access control, and transactional data
+- **Education:** BSc in Computer Science, Menofia University · ITI 9-Month Professional Diploma (Java Track)
+- **Competitive Programming:** top 35 at ICPC ECPC three years in a row (best: 30th of 200+ teams), with 1,300+ problems solved
+- **Currently deepening:** system design, CI/CD, Kubernetes, AWS, and AI integration with Spring AI
 
 ### 🛠️ Tech Stack
 

@@ -13,8 +13,8 @@ Java Backend Engineer building backend services for digital payment systems. I f
 ### 👩‍💻 About Me
 
 - Backend experience in fintech and enterprise e-payment platforms
-- Focused on Spring Boot, microservices, and system reliability
-- Currently deepening: testing, CI/CD, Kafka, and observability
+- Focused on Spring Boot, Microservices, and system reliability
+- Currently deepening: System Design, CI/CD, Kubernetes, AWS, and AI integration with Spring AI
 - ICPC competitive programmer with 1,300+ solved problems
 
 ### 🛠️ Tech Stack
